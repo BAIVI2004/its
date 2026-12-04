@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "gits-mobile",
-    "slug": "gits-mobile",
+    "name": "ITS",
+    "slug": "its",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "gitsmobile",
+    "scheme": "its",
     "userInterfaceStyle": "automatic",
     "ios": {
       "icon": "./assets/expo.icon"
